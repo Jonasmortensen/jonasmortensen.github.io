@@ -7,6 +7,33 @@ title: 'Procedural Planet'
 
 This personal project is an experiment with a new data model for procedural planets.
 
+<style>
+.video-holder {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%;
+  overflow: hidden;
+}
+.video-holder iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+</style>
+<div class="video-holder">
+  <iframe
+    width="640" height="360"
+    src="https://www.youtube.com/embed/NXx1eBT4Jec"
+    title="Procedural Planet"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen
+></iframe>
+</div>
+
 {% include imagenourl.html image="projects/planet/Orbit.png" %}
 
 {% include imagenourl.html image="projects/planet/View3.png" %}
