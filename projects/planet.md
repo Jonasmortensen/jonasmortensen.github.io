@@ -26,7 +26,7 @@ This personal project is an experiment with a new data model for procedural plan
 <div class="video-holder">
   <iframe
     width="640" height="360"
-    src="https://www.youtube.com/embed/NXx1eBT4Jec"
+    src="https://www.youtube.com/embed/8i_nbYxx7N8"
     title="Procedural Planet"
     frameborder="0"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -36,7 +36,7 @@ This personal project is an experiment with a new data model for procedural plan
 
 {% include imagenourl.html image="projects/planet/Orbit.png" %}
 
-{% include imagenourl.html image="projects/planet/View3.png" %}
+{% include imagenourl.html image="projects/planet/Barren.png" %}
 
 Playing games like *No Man's Sky* I was always distracted by the obvious reliance on procedural noises and often thought it yielded uninteresting results. On the contrary I was always impressed with the artistic control that algorithms like Wave Function Collapse (WFC) provide for procedural generation.
 
@@ -56,6 +56,8 @@ Rendering features on the planet project:
 - Volumetric cloud rendering
 - Realistic atmosphere
 
+{% include imagenourl.html image="projects/planet/Forest.png" %}
+
 {% include imagenourl.html image="projects/planet/Beach.png" %}
 
 {% include imagenourl.html image="projects/planet/Clouds.png" %}
@@ -64,4 +66,4 @@ Rendering features on the planet project:
 
 {% include imagenourl.html image="projects/planet/Ocean.png" %}
 
-{% include imagenourl.html image="projects/planet/View2.png" %}
+{% include imagenourl.html image="projects/planet/Sunset.png" %}
